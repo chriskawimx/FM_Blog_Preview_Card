@@ -1,0 +1,140 @@
+/* CSS reset */
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Font family setup */
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Variable setup */
+:root {
+  /* Colors */
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-light: hsl(0, 0%, 42%);
+  --gray-dark: hsl(0, 0%, 7%);
+
+  /* Font size */
+  --fs-100: 0.25rem;
+  --fs-200: 0.5rem;
+  --fs-300: 0.75rem;
+  --fs-400: 1rem;
+  --fs-500: 1.25rem;
+  --fs-600: 1.5rem;
+  --fs-700: 1.75rem;
+  --fs-800: 2rem;
+
+  /* Spacing */
+  --sp-100: 0.25rem;
+  --sp-200: 0.5rem;
+  --sp-300: 0.75rem;
+  --sp-400: 1rem;
+  --sp-500: 1.25rem;
+  --sp-600: 1.5rem;
+  --sp-700: 1.75rem;
+  --sp-800: 2rem;
+
+  /* Font */
+  --primary-font: "Figtree", sans-serif;
+  --font-normal: 500;
+  --font-bold: 800;
+}
+
+/* Styles */
+
+/* Global */
+body {
+  background-color: var(--yellow);
+  font-family: var(--primary-font);
+  height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 86%;
+}
+
+/* Card */
+
+.card {
+  background-color: var(--white);
+  padding: var(--sp-600);
+  border-radius: 1.25rem;
+  border: 0.1rem solid black;
+  box-shadow: 8px 8px 0 0 black;
+}
+
+.card time {
+  display: block;
+}
+
+.card > *,
+.card--content > * {
+  margin-bottom: var(--sp-500);
+}
+
+.card--tag,
+.card h2,
+.card--author p {
+  font-weight: var(--font-bold);
+}
+
+.card--image {
+  width: 100%;
+  border-radius: 0.75rem;
+}
+
+.card--tag {
+  display: inline-block;
+  background-color: var(--yellow);
+  padding: var(--sp-200) var(--sp-300);
+  border-radius: 0.25rem;
+}
+
+.card time {
+  font-size: 0.9rem;
+}
+
+.card h2:hover {
+  color: var(--yellow);
+}
+
+.card--content p {
+  font-size: var(--fs-400);
+  color: var(--gray-light);
+  line-height: 1.5rem;
+}
+
+.card--author {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.card--author img {
+  width: 2rem;
+  margin-right: var(--sp-200);
+}
+
+/* Media queries min width 400 */
+@media screen and (min-width: 420px) {
+  .container {
+    max-width: 380px;
+  }
+}
